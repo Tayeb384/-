@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تحقیق علوم: انواع عدسی و کاربردها</title>
+    <!-- لینک Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- فونت فارسی -->
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="d-flex row justify-content-center">
+    <!-- هدر سایت -->
+    <nav id="header" class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fs-4" href="#">تحقیق علوم</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="منو"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="#overview">معرفی عدسی</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#types">انواع عدسی</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">بیشتر بدانید</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- معرفی کلی عدسی -->
+    <section id="overview" class="container mt-5 col-sm-10 col-lg-8">
+      <div class="card p-4 shadow-lg bg-white">
+        <h2 class="text-center text-primary">عدسی‌ها چیستند؟</h2>
+        <p class="fs-6 mt-3">
+          عدسی قطعه‌ای از مواد شفاف است که به شکلی ساخته شده است که باعث می‌شود
+          تابش‌های نور هنگام عبور از آن به روشی خاص خم شوند. این خم شدن می‌تواند
+          به این معنی باشد که تابش‌ها در یک نقطه خاص همگرا می‌شوند و یا اینکه از
+          یک نقطه خاص واگرا می‌شوند. مواد مورد استفاده برای ساخت لنز می‌تواند یک
+          تکه شیشه یا پلاستیک باشد و شکل لنز تعیین می‌کند که باعث همگرایی یا
+          واگرایی پرتوهای نور می‌شود. کلمه لنز به دلیل شباهت شکل لنزهای همگرا و
+          حبوبات از کلمه لاتین عدس نیز استفاده می‌کند و به آن لنز نیز گفته
+          می‌شود. خم شدن واقعی تابش‌های نوری تولید شده توسط لنز به این دلیل
+          اتفاق می‌افتد که ضریب شکست عدسی نسبت به هوای اطراف مقدار متفاوتی دارد.
+          این رفتار توسط قانون اسنل برای شکست نور توصیف می‌شود که مربوط به زاویه
+          متفاوت بین شعاع تابشی و نور شکسته شده با شاخص‌های شکست برای دو ماده
+          است. به طور خلاصه این قانون می‌گوید اگر پرتو نوری از محیطی با ضریب
+          شکست پایین تر به محیطی با ضریب شکست بالاتر (مثلاً از هوا به شیشه)
+          برود، پرتوی نور به خط نرمال که عمود بر سطح است نزدیک می‌شود. همچنین
+          عکس این موضوع در مورد پرتوهای نوری که از ماده با ضریب شکست بالاتر به
+          ماده با ضریب شکست پایین‌تر می‌روند نیز صدق می‌کند.
+        </p>
+      </div>
+    </section>
+
+    <!-- انواع عدسی ها -->
+    <section id="types" clas s="container mt-5 row row-cols-sm-1 row-cols-md-3 g-4 align-items-stretch">
+      <h2 class="section-title">انواع عدسی‌ها</h2>
+      <div class="row g-4 justify-content-center">
+        <!-- عدسی محدب -->
+        <div class="col-md-4 col-sm-10 text-center">
+          <div
+            class="card lens-card mb-4 shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#convexModal"
+          >
+            <img
+              src="images/slider/محدب.png"
+              alt="عدسی محدب"
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">عدسی محدب دوطرفه</h5>
+              <p class="card-text text-center">
+                این عدسی در هر دو سمت برآمده است<br>(مثل توپ).
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- عدسی مقعر -->
+        <div class="col-md-4 col-sm-10 text-center" style="height: 200px">
+          <div
+            class="card lens-card mb-4 shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#concaveModal"
+          >
+            <img
+              src="images/slider/مقعر.png"
+              alt="عدسی مقعر"
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">عدسی مقعر دو طرفه</h5>
+              <p class="card-text text-center">
+                هر دو طرف آن فرو رفته است <br />(مثل ساعت شنی).
+              </p>
+            </div>
+          </div>
+        </div>
+        <span></span>
+        <div class="col-md-4 col-sm-10 text-center">
+          <div
+            class="card lens-card mb-4 shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#combinationModal"
+          >
+            <img
+              src="images/slider/کوژ-کاو.png"
+              alt="عدسی کوژ-کاو"
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">عدسی کوژ-کاو</h5>
+              <p class="card-text text-center">
+                یکی از سطوحش برآمده و دیگری فرو رفته است، مثل قطره‌ی اشک.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal محدب -->
+    <div
+      class="modal fade"
+      id="convexModal"
+      tabindex="-1"
+      aria-labelledby="convexModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="convexModalLabel">عدسی محدب</h5>
+            <p>
+              وقتی پرتوهای نور به آن بتابند، نورها را به یک نقطه جمع می‌کند به
+              نام کانون. از این نوع عدسی در <b>ذره‌بین،</b> <b>دوربین</b>، و<b>
+                چشم انسان</b
+              >
+              استفاده می‌شود.
+            </p>
+            <ul>
+              <li>عینک برای افراد دوربین (دوربینی)</li>
+              <li>ذره‌بین</li>
+              <li>دوربین و میکروسکوپ</li>
+            </ul>
+            <p><b>ویژگی مهم</b>: می‌تواند تصویر حقیقی یا مجازی تشکیل دهد.</p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal مقعر -->
+    <div
+      class="modal fade"
+      id="concaveModal"
+      tabindex="-1"
+      aria-labelledby="concaveModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="concaveModalLabel">عدسی مقعر</h5>
+            <p>
+              نور را پخش (واگرا) می‌کند، یعنی پرتوها از هم دور می‌شوند. از این
+              نوع عدسی در <b>عینک‌های مخصوص نزدیک‌بین‌ها</b> استفاده می‌شود.
+            </p>
+            <ul>
+              <li>عینک برای نزدیک‌بین‌ها</li>
+              <li>برخی دوربین‌ها</li>
+              <li>لیزرها</li>
+            </ul>
+            <p>
+              <b>ویژگی مهم</b>: همیشه تصویر<b> مجازی، مستقیم و کوچکتر از جسم</b>
+              می‌سازد.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal کوژ-کاو -->
+    <div
+      class="modal fade"
+      id="combinationModal"
+      tabindex="-1"
+      aria-labelledby="combinationModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg col-md-8">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="combinationModalLabel">عدسی ترکیبی</h5>
+            <p>
+              اگر سطح محدب قوی‌تر باشد، نور را همگرا می‌کند؛ اگر سطح مقعر قوی‌تر
+              باشد، واگرا. <br />کاربردها: از این عدسی در <b>دوربین‌ها</b> و
+              <b>عینک‌ها</b> برای کاهش اعوجاج تصویر استفاده می‌شود.
+            </p>
+            <ul>
+              <li>دوربین‌های پیشرفته</li>
+              <li>تلسکوپ</li>
+              <li>میکروسکوپ</li>
+            </ul>
+            <p>
+              این عدسی‌ها برای کاربردهای علمی دقیق و تصویربرداری با کیفیت
+              استفاده می‌شوند.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- بیشتر بدانید -->
+    <div class="container row row-lg-6 justify-content-center">
+      <div class="accordion col-lg-6" id="accordionPanelsStayOpenExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseOne"
+              aria-expanded="true"
+              aria-controls="panelsStayOpen-collapseOne"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseOne"
+            class="accordion-collapse collapse show"
+            aria-labelledby="panelsStayOpen-headingOne"
+          >
+            <div class="accordion-body">
+<b>✳️ حالا بیایید کمی بیشتر درباره عدسی محدب دوطرفه (عدسی همگرا) صحبت کنیم:</b>
+<br>
+این عدسی بسیار مهم است، چون اساس کار بسیاری از ابزارهای نوری است. <br>
+وقتی نورهای موازی (مثلاً از خورشید) به عدسی محدب برسند، پس از عبور، در یک نقطه به نام <b>کانون</b> به هم می‌رسند <br>
+
+<b>📏 فاصله کانونی (f)</b>: فاصله بین مرکز عدسی تا نقطه‌ی کانون است. <br>
+هرچه عدسی ضخیم‌تر باشد، فاصله کانونی کمتر و قدرت همگرایی بیشتر است.
+<br>
+
+<b>🔭 کاربردها:</b>
+
+<ul>
+  <li>در <b>ذره‌بین</b> برای بزرگ‌نمایی اجسام کوچک</li>
+  <li>در <b>دوربین عکاسی</b> برای فوکوس تصویر</li>
+  <li>در <b>چشم انسان</b> برای تمرکز روی اشیاء نزدیک یا دور
+</li>
+  <li>در <b>پروژکتور</b> برای ایجاد تصویر حقیقی روی پرده
+</li>
+</ul>
+
+
+
+
+
+🧠 <b>ویژگی جالب:</b> اگر جسم را در فاصله‌ی کمتر از کانون قرار دهیم، تصویر مجازی و بزرگتر دیده می‌شود (مثل ذره‌بین). <br>
+اما اگر جسم دورتر از کانون باشد، تصویر حقیقی و وارونه تشکیل می‌شود (مثل پروژکتور).
+            </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseTwo"
+              aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseTwo"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseTwo"
+            class="accordion-collapse collapse"
+            aria-labelledby="panelsStayOpen-headingTwo"
+          >
+            <div class="accordion-body">
+<b>عدسی محدب-مقعر (Plano-Convex Lens):</b>
+<br>
+یک طرفش صاف است و طرف دیگرش برآمده.
+<br>
+رفتار نوری‌اش شبیه عدسی محدب است، ولی قدرت همگرایی‌اش کمتر است.
+<br>
+در <b>لیزرها و ابزارهای نوری دقیق</b> استفاده می‌شود.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseThree"
+              aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseThree"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseThree"
+            class="accordion-collapse collapse"
+            aria-labelledby="panelsStayOpen-headingThree"
+          >
+            <div class="accordion-body">
+<b>عدسی مقعر-محدب (Plano-Concave Lens):</b>
+<br>
+یک طرف صاف و طرف دیگرش فرو رفته است.
+<br>
+نور را پخش می‌کند و معمولاً در <b>سیستم‌های تصحیح پرتو</b> (مثل تلسکوپ‌ها) به کار می‌رود.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- لینک Bootstrap JS -->
+<footer id="footer" class="footer">
+  ساخته‌شده با 💙 توسط محمد طیب جبرئیلی
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
